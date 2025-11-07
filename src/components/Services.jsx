@@ -48,12 +48,6 @@ const Services = () => {
   const services = [
     {
       icon: ShieldCheckIcon,
-      title: 'OS Installation',
-      description: 'Clean installation and configuration of Windows, macOS, or Linux with essential drivers and updates.',
-      features: ['Fresh OS install', 'Driver setup', 'Updates & patches', 'Basic app bundle']
-    },
-    {
-      icon: ShieldCheckIcon,
       title: 'Antivirus Removal',
       description: 'Detect and remove viruses, malware, spyware, and adware. Restore performance and security.',
       features: ['Full system scan', 'Threat removal', 'Security hardening', 'Post-fix health check']
@@ -136,11 +130,7 @@ const Services = () => {
       title: 'Personalized Solutions',
       description: 'Tailored services that align with your unique requirements'
     },
-    {
-      icon: ClockIcon,
-      title: 'Proven Track Record',
-      description: '10+ years of successful client relationships and results'
-    },
+
     {
       icon: CurrencyDollarIcon,
       title: 'Comprehensive Support',

@@ -44,7 +44,6 @@ const Navbar = () => {
       href: "/services",
       hasDropdown: true,
       subItems: [
-        { name: "OS Installation", href: "/services#os-installation" },
         { name: "Antivirus Removal", href: "/services#antivirus-removal" },
         { name: "RAM Upgrades", href: "/services#ram-upgrades" },
         { name: "HDD to SSD Upgrades", href: "/services#hdd-to-ssd-upgrades" },

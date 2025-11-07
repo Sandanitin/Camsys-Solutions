@@ -108,15 +108,23 @@ const Contact = () => {
            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
              {/* Our Location */}
              <div className="bg-white rounded-xl shadow-lg p-5 md:p-6 text-center hover:shadow-xl transition-shadow duration-300">
-               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                 <MapPinIcon className="w-8 h-8 text-primary-500" />
-               </div>
-               <h3 className="text-base font-semibold text-gray-900 mb-2">Our Location</h3>
-               <div className="space-y-0.5">
-                 <p className="text-xs text-gray-700 font-medium leading-tight">20/3, 6th Cross, 6th Main</p>
-                 <p className="text-xs text-gray-700 font-medium leading-tight">Agrahara Dasarahalli</p>
-                 <p className="text-xs text-gray-600 leading-tight">Bangalore 560079</p>
-               </div>
+               <a 
+                 href="https://www.google.com/maps/place/CAMSYS+SOLUTIONS,+20%2F3,+6th+Cross,+6th+Main+Rd,+Agrahara+Dasarahalli,+Bengaluru,+Karnataka+560079/@12.9718905,77.5946609,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae3dee1c05dd2d:0x99935aaac9cd1a2a!8m2!3d12.9718853!4d77.5972358!16s%2Fg%2F11q2v6vq3f?entry=ttu"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 className="block"
+               >
+                 <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                   <MapPinIcon className="w-8 h-8 text-primary-500" />
+                 </div>
+                 <h3 className="text-base font-semibold text-gray-900 mb-2">Our Location</h3>
+                 <div className="space-y-0.5">
+                   <p className="text-xs text-gray-700 font-medium leading-tight">20/3, 6th Cross, 6th Main</p>
+                   <p className="text-xs text-gray-700 font-medium leading-tight">Agrahara Dasarahalli</p>
+                   <p className="text-xs text-gray-600 leading-tight">Bangalore 560079</p>
+                   <p className="text-xs text-blue-600 mt-1 font-medium">View on Google Maps →</p>
+                 </div>
+               </a>
              </div>
 
              {/* Phone Number */}
@@ -124,8 +132,11 @@ const Contact = () => {
                <div className="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                  <PhoneIcon className="w-8 h-8 text-secondary-500" />
                </div>
-               <h3 className="text-lg font-semibold text-gray-900 mb-3">Phone Number</h3>
-               <p className="text-gray-700 font-medium">9731728622</p>
+               <h3 className="text-lg font-semibold text-gray-900 mb-3">Phone Numbers</h3>
+               <div className="space-y-1">
+                 <p className="text-gray-700 font-medium">9731728622</p>
+                 <p className="text-gray-700 font-medium">9379445822</p>
+               </div>
              </div>
 
              {/* Email Address */}
@@ -147,7 +158,7 @@ const Contact = () => {
                </div>
                <h3 className="text-base font-semibold text-gray-900 mb-2">Business Hours</h3>
                <div className="space-y-0.5">
-                 <p className="text-xs text-gray-700 font-medium leading-tight">Monday to Saturday: 9:00AM - 5:00PM</p>
+                 <p className="text-xs text-gray-700 font-medium leading-tight">Monday to Saturday: 9:00 AM - 7:30 PM</p>
                </div>
              </div>
            </div>

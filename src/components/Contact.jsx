@@ -109,7 +109,7 @@ const Contact = () => {
              {/* Our Location */}
              <div className="bg-white rounded-xl shadow-lg p-5 md:p-6 text-center hover:shadow-xl transition-shadow duration-300">
                <a 
-                 href="https://www.google.com/maps/place/CAMSYS+SOLUTIONS,+20%2F3,+6th+Cross,+6th+Main+Rd,+Agrahara+Dasarahalli,+Bengaluru,+Karnataka+560079/@12.9718905,77.5946609,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae3dee1c05dd2d:0x99935aaac9cd1a2a!8m2!3d12.9718853!4d77.5972358!16s%2Fg%2F11q2v6vq3f?entry=ttu"
+                 href="https://maps.app.goo.gl/qHr7K3LWz5XCeiiz5"
                  target="_blank"
                  rel="noopener noreferrer"
                  className="block"
@@ -296,14 +296,14 @@ const Contact = () => {
                <div className="bg-white rounded-2xl shadow-lg p-6">
                  <div className="rounded-lg overflow-hidden mb-4">
                    <iframe
-                     title="Camsys Solutions Location Map"
-                     src="https://www.google.com/maps?q=20/3,%206th%20Cross,%206th%20Main,%20Agrahara%20Dasarahalli,%20Bangalore%20560079&output=embed"
-                     width="100%"
-                     height="220"
-                     style={{ border: 0 }}
-                     allowFullScreen=""
-                     loading="lazy"
-                     referrerPolicy="no-referrer-when-downgrade"
+                    title="Camsys Solutions Location Map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.217951610572!2d77.5946609!3d12.9718905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3dee1c05dd2d%3A0x99935aaac9cd1a2a!2sCAMSYS%20SOLUTIONS%2C%2020%2F3%2C%206th%20Cross%2C%206th%20Main%2C%20Agrahara%20Dasarahalli%2C%20Bengaluru%2C%20Karnataka%20560079!5e0!3m2!1sen!2sin!4v1630000000000!5m2!1sen!2sin"
+                    width="100%"
+                    height="220"
+                    style={{ border: 0 }}
+                    allowFullScreen=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
                    />
                  </div>
                  <h3 className="text-xl font-semibold text-gray-900 mb-3">Visit Our Office</h3>
@@ -311,7 +311,7 @@ const Contact = () => {
                    Located at 20/3, 6th Cross, 6th Main, Agrahara Dasarahalli, Bangalore 560079. Our office is easily accessible and equipped with modern facilities for client consultations.
                  </p>
                  <a
-                   href="https://maps.google.com/maps/place/20/3,+6th+Cross,+6th+Main,+Agrahara+Dasarahalli,+Bangalore,+Karnataka+560079"
+                  href="https://www.google.com/maps/place/CAMSYS+SOLUTIONS/@12.9718905,77.5946609,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae3dee1c05dd2d:0x99935aaac9cd1a2a!8m2!3d12.9718853!4d77.5972358!16s%2Fg%2F11q2v6vq3f?entry=ttu"
                    target="_blank"
                    rel="noreferrer"
                    className="inline-block mt-4 text-primary-600 hover:text-primary-700 font-semibold"

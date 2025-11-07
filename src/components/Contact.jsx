@@ -334,7 +334,7 @@ const Contact = () => {
                    </div>
                    <div className="flex items-center">
                      <ClockIcon className="w-5 h-5 text-gray-500 mr-3" />
-                     <span className="text-gray-700">Mon-Sat: 9AM-5PM</span>
+                     <span className="text-gray-700">Monday to Saturday: 9:00 AM - 7:30 PM</span>
                    </div>
                  </div>
                </div>

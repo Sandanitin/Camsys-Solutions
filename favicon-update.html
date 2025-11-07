@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Favicon Generator</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .container { margin: 20px 0; }
+        button { 
+            padding: 10px 15px; 
+            background: #2563eb; 
+            color: white; 
+            border: none; 
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        button:disabled { 
+            background: #94a3b8;
+            cursor: not-allowed;
+        }
+        #downloadLinks {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8fafc;
+            border-radius: 6px;
+        }
+        .download-link {
+            display: block;
+            margin: 10px 0;
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .download-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Favicon Generator</h1>
+    <p>Your logo.jpg will be used to generate favicon files. Click the button below to generate and download the files.</p>
+    
+    <div class="container">
+        <button id="generateBtn">Generate Favicons</button>
+    </div>
+    
+    <div id="downloadLinks"></div>
+
+    <script>
+        document.getElementById('generateBtn').addEventListener('click', async function() {
+            const btn = this;
+            btn.disabled = true;
+            btn.textContent = 'Generating...';
+            
+            try {
+                // Try to load the logo.jpg from the public folder
+                const response = await fetch('/logo.jpg');
+                if (!response.ok) throw new Error('Could not load logo.jpg');
+                
+                const blob = await response.blob();
+                const img = new Image();
+                
+                img.onload = function() {
+                    generateFavicons(img);
+                    btn.textContent = 'Generate Complete!';
+                };
+                
+                img.onerror = function() {
+                    throw new Error('Failed to load the image');
+                };
+                
+                img.src = URL.createObjectURL(blob);
+            } catch (error) {
+                alert('Error: ' + error.message);
+                btn.disabled = false;
+                btn.textContent = 'Try Again';
+            }
+        });
+
+        function generateFavicons(img) {
+            const sizes = [
+                { name: 'favicon.ico', size: 32 },
+                { name: 'favicon-16x16.png', size: 16 },
+                { name: 'favicon-32x32.png', size: 32 },
+                { name: 'apple-touch-icon.png', size: 180 }
+            ];
+
+            const downloadLinks = document.getElementById('downloadLinks');
+            downloadLinks.innerHTML = '<h3>Download Generated Icons:</h3>';
+            downloadLinks.innerHTML += '<p>Replace these files in your <code>public</code> folder:</p>';
+
+            sizes.forEach(({name, size}) => {
+                const canvas = document.createElement('canvas');
+                const ctx = canvas.getContext('2d');
+                canvas.width = size;
+                canvas.height = size;
+                
+                // Draw white background for favicon.ico to ensure visibility
+                if (name === 'favicon.ico') {
+                    ctx.fillStyle = 'white';
+                    ctx.fillRect(0, 0, size, size);
+                }
+                
+                // Draw the image
+                ctx.drawImage(img, 0, 0, size, size);
+                
+                // Create download link
+                const link = document.createElement('a');
+                link.className = 'download-link';
+                link.download = name;
+                link.href = name.endsWith('.ico') 
+                    ? canvasToIco(canvas) 
+                    : canvas.toDataURL('image/png');
+                link.textContent = `Download ${name}`;
+                downloadLinks.appendChild(link);
+            });
+        }
+        
+        // Simple canvas to ICO converter
+        function canvasToIco(canvas) {
+            const img = canvas.toDataURL('image/png').replace('image/png', 'image/x-icon');
+            return img;
+        }
+    </script>
+</body>
+</html>

@@ -48,7 +48,7 @@ const Services = () => {
   const services = [
     {
       icon: ShieldCheckIcon,
-      title: 'Antivirus Removal',
+      title: 'Virus Removal',
       description: 'Detect and remove viruses, malware, spyware, and adware. Restore performance and security.',
       features: ['Full system scan', 'Threat removal', 'Security hardening', 'Post-fix health check']
     },
